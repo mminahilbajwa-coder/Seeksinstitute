@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our-Library | Seek Educational Institute</title>
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial;
+}
+
+/* Navigation Bar */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    height: 65px;
+    width: auto;
+}
+
+.logo-area h1 {
+    font-size: 28px;
+    color: #0c1739;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Main Menu */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li > a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li > a:hover,
+.menu li > a.active {
+    color: #c9a227;
+    border-bottom: 2px solid #c9a227;
+    padding-bottom: 4px;
+}
+
+/* Admission-open Button */
+
+.menu li > a.admission-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #b8941f);
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 4px 10px rgba(212,175,55,0.4);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.menu li > a.admission-btn:hover {
+    background: linear-gradient(135deg, #b8941f, #d4af37);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+}
+
+/* Gallery Dropdown */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 220px;
+    list-style: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1001;
+}
+
+.dropdown li {
+    width: 100%;
+}
+
+.menu .dropdown li a {
+    display: block;
+    padding: 12px 18px;
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+}
+
+.menu .dropdown li a:hover {
+    background: #f5f0df;
+    color: #c9a227;
+    padding: 12px 18px;
+    border: none;
+}
+
+/* Dropdown Show on Hover */
+
+.menu li:hover > .dropdown {
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .logo-area h1 {
+        font-size: 21px;
+    }
+
+}
+.hero {
+min-height: 430px;
+background:linear-gradient(rgba(0,25,70,.55),rgba(0,25,70,.55)),
+url("images (37).jpg");
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 30px;
+}
+
+.hero h3 {
+    font-size: 20px;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #ffcf24;
+}
+
+.hero p {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.about {display: flex;align-items: center;gap: 35px; padding: 60px 7%;}
+
+.about-img,
+.about-text {
+    flex: 1;
+}
+
+.about-img img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.about-text h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.sports {
+    background: #e5efff;
+    padding: 55px 5%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #08265b;
+}
+
+.sports-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.sport-card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 15px;
+    border: 2px solid #c5d9fa;
+    transition: 0.3s;
+}
+
+.sport-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px #aabbd5;
+}
+
+.sport-card h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.sport-card p {
+    line-height: 1.6;
+}
+
+.activities {
+    padding: 55px 7%;
+}
+
+.activity-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #d5dfef;
+    max-width: 700px;
+    margin: auto;
+}
+
+.activity-box ul {
+    list-style: none;
+}
+
+.activity-box li {
+    font-size: 19px;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.winners {
+    background: #08265b;
+    color: white;
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.winners h2 {
+    font-size: 32px;
+    color: #ffca28;
+    margin-bottom: 20px;
+}
+
+.winners p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+  .round-img{height: 100px;width: 100px;border-radius: 50px;object-fit: cover;}
+.gallery {
+    padding: 55px 5%;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+ .pro-footer{background:#b8941f;color:white;padding:35px 5%;}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+<nav>
+
+    <div class="logo-area">
+
+        <img src="WhatsApp Image 2026-10-12 at 6.07.40 PM.jpeg"
+        alt="Seeks Educational Institute Logo">
+
+        <h1>Seeks Educational Institute</h1>
+
+    </div>
+
+    <ul class="menu">
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="about.html">About</a>
+<ul class="dropdown">
+<li><a href="Our-History.html">Our-History</a></li>
+<li><a href="Our-Mission">Our-Mission</a></li>
+<li><a href="Our-Staff">Our-Staff</a></li>
+<li><a href="Our-Investers">Our Invester</a></li>
+</li>
+</li>
+</ul>
+</li>
+<li><a href="admission.html">Admissions</a></li>
+<li><a href="program.html">Programs</a>
+<ul class="dropdown">
+<li><a href="Early-Years.html">Early-Years</a></li>
+<li><a href="Middle-classes.html">Middle</a></li>
+<li><a href="Primary-Classes.html">Primary</a></li>
+<li><a href="High-Classes.html">High</a></li>
+</li>
+</li>
+</ul>
+<!-- Gallery Dropdown Menu -->
+<li><a href="gallery.html">Gallery ▼</a>
+<ul class="dropdown">
+<li><a href="Sports-Day.html">Sports-Day</a></li>
+<li><a href="Annual-Function.html">Annual-Function</a></li>
+<li><a href="Teachers-Day.html">Teachers-Day</a></li>
+<li><a href="Class-Room-Activities.html">Class-Room-Activities</a></li>
+<li><a href="Our-Toppers.html">Our-Toppers</a></li>
+<li><a href="National-Days.html">National-Days</a></li>
+<li><a href="Our-Library.html">Our-Library</a></li>
+<li><a href="Learning-in-Classroom.html">Learning-in-Classroom</a></li>
+<li><a href="School-Building.html">School-Building</a></li>
+<li><a href="School-Trip.html">School-Trip</a></li>
+            </ul>
+
+      </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+        <!-- Admission Button -->
+
+        <li>
+            <a href="admission-open.html" class="admission-btn">
+                Admission-open
+            </a>
+        </li>
+
+    </ul>
+ 
+</nav>
+
+<!-- Navigation End -->
+
+<br><br>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h3>WELCOME TO OUR SCHOOL</h3>
+        <h1>ANNUAL <span>Sports-Day</span></h1>
+        <p>Play • Compete • Win</p>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="about-img">
+        <img src="images (40).jpg" alt="Sports students">
+    </div>
+    <div class="about-text">
+        <h2>Welcome to Our Annual Sports-Day!</h2>
+        <p>
+            Sports-Day is a celebration of energy, teamwork and
+            healthy competition. It encourages students to stay
+            active, build confidence and show their talents in
+            different sports.
+        </p>
+        <p>
+            Our school organizes this special event every year
+            to promote physical fitness, discipline, friendship
+            and sportsmanship among students.
+        </p>
+    </div>
+</section>
+
+<section class="sports" id="sports">
+    <h2 class="heading">Sports Competitions</h2>
+
+    <div class="sports-container">
+        <div class="sport-card">
+            <img src="images (42).jpg"class="round-img">
+            <h3>Cricket</h3>
+            <p>Show your batting and bowling skills.</p>
+        </div>
+
+        <div class="sport-card">
+        <img src="images (43).jpg"class="round-img">
+            <h3>Football</h3>
+            <p>Enjoy teamwork and exciting matches.</p>
+        </div>
+
+        <div class="sport-card">
+            <img src="images (41).jpg"class="round-img">
+            <h3>Race</h3>
+            <p>Run fast and reach the finish line.</p>
+        </div>
+
+        <div class="sport-card">
+            <img src="download (14).jpg"class="round-img">
+            <h3>Badminton</h3>
+            <p>Show your speed and coordination.</p>
+        </div>
+    </div>
+</section>
+
+<section class="activities" id="activities">
+    <h2 class="heading">Sports-Day Activities</h2>
+    <div class="activity-box">
+        <ul>
+            <li><img src="images (44).jpg"class="round-img">Track and Field Races</li>
+            <li><img src="images (45).jpg"class="round-img">Team Sports Competitions</li>
+            <li> <img src="images (46).jpg"class="round-img">Fun Games</li>
+            <li> <img src="images (47).jpg"class="round-img">Prize Distribution</li>
+            <li> <img src="images (48).jpg"class="round-img">Closing Ceremony</li>
+        </ul>
+    </div>
+</section>
+
+<section class="winners">
+    <h2>🏅 Winners & Achievements</h2>
+    <p>
+        Congratulations to all the winners!
+        Your hard work, dedication and teamwork
+        made this Sports-Day memorable.
+    </p>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2 class="heading">Event Gallery</h2>
+    <div class="gallery-container">
+        <img src="images (37).jpg" alt="Running race">
+        <img src="photo-1579952363873-27f3bade9f55.avif" alt="Football">
+        <img src="images (38).jpg" alt="Sports activity">
+        <img src="images (39).jpg" alt="Sports competition">
+    </div>
+</section>
+<br>
+<footer class="pro-footer">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;">
+<div><h3 style="color:#0a2a5e;">SEEKS EDUCATIONAL INSTITUTE</h3><p style="font-size:13px;color:#fcfdfe;margin-top:8px;">Islamabad, Pakistan<br>Quality Education Since 2018</p></div>
+<div><h3>Connect With Us</h3>
+<a href="http://www.youtube.com/@SeekseducationalinstituteISB" target="_blank" ><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+<a href="https://whatsapp.com/channel/0029VbAnZGr9MF943Mqff02p"target="blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@seeks.educational?is_from_webapp=1&sender_device=pc"><i class="fa fa-telegram" aria-hidden="true"></i></a>
+</div>
+
+<div><h3>Contact</h3><p style="font-size:13px;color:#f7f9fa;">+92 343 0075588<br>info:@seek.institiue.gmail.com
+</div>
+</div><br>
+
+<br>
+<div class="footer-bottom"><center><span>@ 2026 Seeks Educational Institute Islamabad. All Rights Reserved.</span><span>Privacy | Terms</span></center></div>
+</footer>
+</body>
+</html>
+
+
+
+
