@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our-Library | Seek Educational Institute</title>
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial;
+}
+
+/* Navigation Bar */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    height: 65px;
+    width: auto;
+}
+
+.logo-area h1 {
+    font-size: 28px;
+    color: #0c1739;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Main Menu */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li > a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li > a:hover,
+.menu li > a.active {
+    color: #c9a227;
+    border-bottom: 2px solid #c9a227;
+    padding-bottom: 4px;
+}
+
+/* Admission-open Button */
+
+.menu li > a.admission-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #b8941f);
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 4px 10px rgba(212,175,55,0.4);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.menu li > a.admission-btn:hover {
+    background: linear-gradient(135deg, #b8941f, #d4af37);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+}
+
+/* Gallery Dropdown */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 220px;
+    list-style: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1001;
+}
+
+.dropdown li {
+    width: 100%;
+}
+
+.menu .dropdown li a {
+    display: block;
+    padding: 12px 18px;
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+}
+
+.menu .dropdown li a:hover {
+    background: #f5f0df;
+    color: #c9a227;
+    padding: 12px 18px;
+    border: none;
+}
+
+/* Dropdown Show on Hover */
+
+.menu li:hover > .dropdown {
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .logo-area h1 {
+        font-size: 21px;
+    }
+
+}
+        .history-banner {
+            width: 100%;
+            height: 145px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(
+                90deg,
+                #001b49,
+                #064b91,
+                skyblue,
+                white,
+                rgb(255, 255, 255)
+            );
+            border: 3px solid #d5dce8;
+        }
+
+        .history-banner img {
+            width: 40%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+
+    
+
+        .banner-content {
+            position: absolute;
+            top: 50%;
+            left: 5%;
+            transform: translateY(-50%);
+            color: white;
+            z-index: 2;
+        }
+
+        .banner-content h1 {
+            font-size: 42px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .banner-content p {
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        .yellow-line {
+            width: 70px;
+            height: 5px;
+            background-color: #ffc107;
+            margin-top: 12px;
+        }
+
+    
+
+        .bottom-border {
+            width: 100%;
+            height: 5px;
+            background-color: #0879d1;
+        }
+
+    
+
+        @media (max-width: 600px) {
+
+            .history-banner {
+                height: 115px;
+            }
+
+            .banner-content h1 {
+                font-size: 27px;
+            }
+
+            .banner-content p {
+                font-size: 14px;
+            }
+
+            .yellow-line {
+                width: 50px;
+                height: 4px;
+            }
+        }
+.gallery-hero {height: 195px;background:linear-gradient(rgba(10, 55, 100, 0.75), rgba(10, 55, 100, 0.75)),
+ url("WhatsApp Image 2026-10-12 at 5.11.25 AM.jpeg");
+background-size: cover;background-position: center;background-repeat: no-repeat;display: flex;justify-content: center;
+ align-items: center;text-align: center;color: white;}
+.hero-content h1 {font-size: 50px;font-weight: bold;margin: 0 0 8px;}
+.hero-content p {font-size: 18px;margin: 0;}
+.hero-line {width: 60px;height: 5px;background: #0785e8;margin: 22px auto 0;}
+@media (max-width: 600px) {
+.gallery-hero {height: 180px; padding: 10px; }
+.hero-content h1 {font-size: 34px;}
+.hero-content p {font-size: 14px;}
+}
+.cards{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 40px;
+}
+.card{
+width: 250px;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+color: rgb(39, 37, 37);
+transition: 0.35;
+box-shadow:0px 0px 10px #0a2342;
+}
+.card:hover{
+transform: scale(1.05);
+}
+.card img{
+width: 120px;
+height: 120px;
+border-radius: 50%;
+object-fit: cover;
+margin-bottom: 10px;
+}
+.pro-footer{background:#b8941f;color:white;padding:35px 5%; width: 100%; height: 50%;}
+
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <nav>
+<div class="logo-area">
+<img src="WhatsApp Image 2026-10-12 at 6.07.40 PM.jpeg"alt="Seeks Educational Institute Logo">
+<h1>Seeks Educational Institute</h1>
+</div>
+<ul class="menu">
+
+
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="about.html">About</a>
+<ul class="dropdown">
+<li><a href="Our-History.html">Our-History</a></li>
+<li><a href="Our-Mission">Our-Mission</a></li>
+<li><a href="Our-Staff">Our-Staff</a></li>
+<li><a href="Our-Investers">Our Invester</a></li>
+
+</li>
+</li>
+</ul>
+</li>
+<li><a href="admission.html">Admissions</a></li>
+<li><a href="program.html">Programs</a>
+<ul class="dropdown">
+<li><a href="Early-Years.html">Early-Years</a></li>
+<li><a href="Middle-classes.html">Middle</a></li>
+<li><a href="Primary-Classes.html">Primary</a></li>
+<li><a href="High-Classes.html">High</a></li>
+
+</li>
+</li>
+</ul>
+    <!-- Gallery Dropdown Menu -->
+<li><a href="gallery.html">Gallery ▼</a>
+<ul class="dropdown">
+<li><a href="Sports-Day.html">Sports-Day</a></li>
+<li><a href="Annual-Function.html">Annual-Function</a></li>
+<li><a href="Teachers-Day.html">Teachers-Day</a></li>
+<li><a href="Class-Room-Activities.html">Class-Room-Activities</a></li>
+<li><a href="Our-Toppers.html">Our-Toppers</a></li>
+<li><a href="National-Days.html">National-Days</a></li>
+<li><a href="Our-Library.html">Our-Library</a></li>
+<li><a href="Learning-in-Classroom.html">Learning-in-Classroom</a></li>
+<li><a href="School-Building.html">School-Building</a></li>
+<li><a href="School-Trip.html">School-Trip</a></li>
+            </ul>
+
+     
+  </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+        <!-- Admission Button -->
+
+        <li>
+            <a href="admission-open.html" class="admission-btn">
+                Admission-open
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Navigation End -->
+
+<br>
+
+<section class="gallery-hero">
+<div class="hero-content">
+<h1>Our Gallery</h1>
+<h5>Date: 2026-02-17</h5>
+<p> A glimpse of our school life, events and memorable moments.</p>
+<div class="hero-line"></div>
+</div>
+</section>
+<br>
+<div class="cards">
+<div class="card">
+<img src="images (15).jpg"></a>
+<h3>Annual-Function</h3>
+<h5>Date: 2026-04-15</h5>
+<p>The Annual-Function is one of the most exciting and awaited events in the school year.</p>
+</div>
+<div class="card">
+<img src="download.jpg">
+<h3>School-Building</h3>
+<h5>Date: 2026-06-30</h5>
+<p>A School-Building stands as a symbol of knowledge, growth, and community. </p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="images (16).jpg">
+<h3>Sports-Day</h3>
+<h5>Date: 2026-09-27</h5>
+<p>
+The event begins with an opening ceremony and a grand march-past by the students.
+
+</p>
+</div>
+<div class="card">
+<img src="images (20).jpg">
+<h3>National-Days Celebration</h3>
+<h5>Date: 2026-11-12</h5>
+<p>People proudly hoist the national flag on government buildings, schools, and homes.
+</p>
+</div>
+</div>
+<div class="cards">
+<div class="card">
+<img src="images (19).jpg"></a>
+<h3>School-Trip</h3>
+<h5>Date: 2026-12-02</h5>
+<p>Our school organized a wonderful one-day trip for all the students.</p>
+</div>
+<div class="card">
+<img src="images (18).jpg">
+<h3>Science labs</h3>
+<p>It is full of interesting tools like microscopes, test tubes, and beakers.
+</p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="WhatsApp Image 2026-10-12 at 5.11.27 AM.jpeg">
+<h3>Computer Lab</h3>
+<h5>Date: 2026-10-17</h5>
+<p>A computer lab is a special room in schools, colleges, or libraries with multiple computers.</p>
+</div>
+<div class="card">
+<img src="images (49).jpg">
+<h3>Teachers-Day</h3>
+<h5>Date: 2026-10-10</h5>
+<p> To the world, you may be just a teacher, but to your students, you are a hero.</p>
+</div>
+</div>
+<div class="cards">
+<div class="card">
+<img src="download (1).jpg"></a>
+<h3>Our-Library</h3>
+<h5>Date: 2026-01-28</h5>
+<p>A library is a treasure house of knowledge and a peaceful sanctuary for readers.</p>
+</div>
+<div class="card">
+<img src="pexels-kseniachernaya-8535233.jpg">
+<h3>Classroom Activities</h3>
+<h5>Date: 2026-10-12</h5>
+<p>Engaging classroom activities promote teamwork, boost student focus, and make learning fun.</p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="download (2).jpg">
+<h3>Our-Toppers</h3>
+<h5>Date: 2026-02-23</h5>
+<p>Toppers aren't born different; they just build better habits, stay consistent.</p>
+</div>
+<div class="card">
+<img src="download (3).jpg">
+<h3>Learning-in-Classroom</h3>
+<h5>Date: 2026-07-21</h5>
+<p>Learning in a classroom provides a structured and collaborative environment that helps student.</p>
+</div>
+</div>
+<br>
+
+<footer class="pro-footer">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;">
+<div><h3 style="color:#0a2a5e;">SEEKS EDUCATIONAL INSTITUTE</h3><p style="font-size:13px;color:#fcfdfe;margin-top:8px;">Islamabad, Pakistan<br>Quality Education Since 2018</p></div>
+<div><h3>Connect With Us</h3>
+<a href="http://www.youtube.com/@SeekseducationalinstituteISB" target="_blank" ><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+<a href="https://whatsapp.com/channel/0029VbAnZGr9MF943Mqff02p"target="blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@seeks.educational?is_from_webapp=1&sender_device=pc"><i class="fa fa-telegram" aria-hidden="true"></i></a>
+</div>
+
+<div><h3>Contact</h3><p style="font-size:13px;color:#f7f9fa;">+92 343 0075588<br>info@seeks.edu.pk</p></div>
+</div>
+</div><br>
+
+<br>
+<div class="footer-bottom"><center><span>@ 2026 Seeks Educational Institute Islamabad. All Rights Reserved.</span><span>Privacy | Terms</span></center></div>
+</footer>
+</body>
+</html>

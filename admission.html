@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our-Library | Seek Educational Institute</title>
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial;
+}
+
+/* Navigation Bar */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    height: 65px;
+    width: auto;
+}
+
+.logo-area h1 {
+    font-size: 28px;
+    color: #0c1739;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Main Menu */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li > a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li > a:hover,
+.menu li > a.active {
+    color: #c9a227;
+    border-bottom: 2px solid #c9a227;
+    padding-bottom: 4px;
+}
+
+/* Admission-open Button */
+
+.menu li > a.admission-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #b8941f);
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 4px 10px rgba(212,175,55,0.4);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.menu li > a.admission-btn:hover {
+    background: linear-gradient(135deg, #b8941f, #d4af37);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+}
+
+/* Gallery Dropdown */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 220px;
+    list-style: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1001;
+}
+
+.dropdown li {
+    width: 100%;
+}
+
+.menu .dropdown li a {
+    display: block;
+    padding: 12px 18px;
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+}
+
+.menu .dropdown li a:hover {
+    background: #f5f0df;
+    color: #c9a227;
+    padding: 12px 18px;
+    border: none;
+}
+
+/* Dropdown Show on Hover */
+
+.menu li:hover > .dropdown {
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .logo-area h1 {
+        font-size: 21px;
+    }
+
+}
+# main{
+position: relative;
+height: 500px;
+width: 100%;
+margin-top: 100px;
+}
+img{
+height: 500px;
+width: 100%;
+}
+.banner{background:#0a2342;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:0 0 0 5%;overflow:hidden;position:relative;}
+.banner-left{width:60%;padding:40px 20px 40px 0;}
+.banner-left h1{font-size:52px;color:#e8c765;line-height:1;font-weight:900;}
+.banner-left p{color:white;margin:12px 0;font-size:16px;}
+.btn-gold{background:linear-gradient(#e8c765,#d4a44a);color:#0a2342;padding:12px 22px;border-radius:8px;font-weight:600;border:none;cursor:pointer;display:inline-block;text-decoration:none;}
+.banner-right{width:40%;height:300px;background:url('WhatsApp Image 2026-10-12 at 6.07.40 PM.jpeg') center/cover;}
+
+.container{padding:30px 5%;display:flex;gap:30px;flex-wrap:wrap;}
+.left{flex:2;min-width:300px;}
+.right{flex:1;min-width:300px;}
+
+h2{font-size:26px;margin-bottom:15px;border-bottom:3px solid #e8c765;display:inline-block;}
+.req-list{list-style:none;margin:15px 0;}
+.req-list li{margin:8px 0;font-size:15px;}
+.req-list li::before{content:"✔";background:#e8c765;color:#0a2342;width:22px;
+height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin-right:8px;font-size:12px;}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px;margin:20px 0;}
+.step-card{background:white;border-radius:10px;padding:15px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+.step-num{background:#0a2342;border:3px solid #e8c765;color:#e8c765;width:45px;height:45px;border-radius:50%;
+display:flex;align-items:center;justify-content:center;margin:0 auto 10px;font-weight:900;font-size:20px;}
+
+table{width:100%;border-collapse:collapse;margin-top:15px;background:#fff9e6;}
+th{background:#e8c765;color:#0a2342;padding:12px;text-align:left;font-size:14px;}
+td{padding:10px 12px;border-bottom:1px solid #f0d9a0;font-size:13px;}
+tr:nth-child(even){background:#fff2c8;}
+
+.right-box{border:2px solid #e8c765;border-radius:10px;overflow:hidden;background:white;}
+.right-header{background:#0a2342;padding:15px;text-align:center;}
+.right-header h3{color:#e8c765;}
+.right-header img{width:100%;height:160px;object-fit:cover;border-radius:6px;margin:10px 0;}
+.form{padding:20px;}
+.form label{font-size:13px;font-weight:700;display:block;margin-top:12px;}
+.form input,.form select{width:100%;padding:10px;margin-top:5px;border:1px solid #ccc;border-radius:6px;background:#fffef7;}
+.form input[type=file]{border:1px dashed #e8c765;}
+.submit{width:100%;margin-top:20px;}
+.pro-footer{background:#b8941f;color:white;padding:35px 5%;}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<nav>
+<div class="logo-area">
+<img src="WhatsApp Image 2026-10-12 at 6.07.40 PM.jpeg"alt="Seeks Educational Institute Logo">
+<h1>Seeks Educational Institute</h1>
+</div>
+<ul class="menu">
+
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="about.html">About</a>
+<ul class="dropdown">
+<li><a href="Our-History.html">Our-History</a></li>
+<li><a href="Our-Mission">Our-Mission</a></li>
+<li><a href="Our-Staff">Our-Staff</a></li>
+<li><a href="Our-Investers">Our Invester</a></li>
+
+</li>
+</li>
+</ul>
+</li>
+<li><a href="admission.html">Admissions</a></li>
+<li><a href="program.html">Programs</a>
+<ul class="dropdown">
+<li><a href="Early-Years.html">Early-Years</a></li>
+<li><a href="Middle-classes.html">Middle</a></li>
+<li><a href="Primary-Classes.html">Primary</a></li>
+<li><a href="High-Classes.html">High</a></li>
+
+</li>
+</li>
+</ul>
+<!-- Gallery Dropdown Menu -->
+<li><a href="gallery.html">Gallery ▼</a>
+<ul class="dropdown">
+<li><a href="Sports-Day.html">Sports-Day</a></li>
+<li><a href="Annual-Function.html">Annual-Function</a></li>
+<li><a href="Teachers-Day.html">Teachers-Day</a></li>
+<li><a href="Class-Room-Activities.html">Class-Room-Activities</a></li>
+<li><a href="Our-Toppers.html">Our-Toppers</a></li>
+<li><a href="National-Days.html">National-Days</a></li>
+<li><a href="Our-Library.html">Our-Library</a></li>
+<li><a href="Learning-in-Classroom.html">Learning-in-Classroom</a></li>
+<li><a href="School-Building.html">School-Building</a></li>
+<li><a href="School-Trip.html">School-Trip</a></li>
+            </ul>
+
+       </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+        <!-- Admission Button -->
+
+        <li>
+            <a href="admission-open.html" class="admission-btn">
+                Admission-open
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Navigation End -->
+
+<br>
+<div class="banner">
+<div class="banner-left">
+<h1>Admission-open 2025-26</h1>
+<p><b>Join Seeks Educational Institute - Where Future Leaders Are Built.</b><br>Admissions are now open for the academic year 2025-26 across all grades.</p>
+<a href="#apply" class="btn-gold">Apply Now →</a>
+
+</div>
+<div class="banner-right"></div>
+</div>
+
+<div class="container">
+
+<div class="left">
+<h2>Admission Requirements</h2>
+<ul class="req-list">
+<li>Completed Application Form (Online)</li>
+<li>Previous School Report / Transcript</li>
+<li>Birth Certificate / Proof of Age</li>
+<li>Passport-size Photographs (4 copies)</li>
+<li>Transfer Certificate (if applicable)</li>
+<li>Minimum Age: 5 years for Grade 1 as of June 2025</li>
+</ul>
+
+<h2 style="margin-top:30px;">Admission Process - 4 Simple Steps</h2>
+<div class="steps">
+<div class="step-card"><div class="step-num">1</div><b>Submit Application</b><p style="font-size:12px;margin-top:5px;">Fill the online application form with required documents.</p></div>
+<div class="step-card"><div class="step-num">2</div><b>Document Verification</b><p style="font-size:12px;margin-top:5px;">Our team will review and verify submitted documents.</p></div>
+<div class="step-card"><div class="step-num">3</div><b>Assessment & Interaction</b><p style="font-size:12px;margin-top:5px;">Student assessment and parent interaction session.</p></div>
+<div class="step-card"><div class="step-num">4</div><b>Admission Confirmation</b><p style="font-size:12px;margin-top:5px;">Receive admission offer & fee payment details.</p></div>
+</div>
+
+<h2 style="margin-top:30px;">Important Dates</h2>
+<table>
+<tr><th>Event</th><th>Date</th><th>Details</th></tr>
+<tr><td>Applications Open</td><td>15th Feb 2026</td><td>Online applications are now live</td></tr>
+<tr><td>Last Date to Apply</td><td>30th Apr 2026</td><td>Submit before 5:00 PM IST</td></tr>
+<tr><td>Entrance Assessment</td><td>10th - 15th May 2026</td><td>Grade-wise assessment will be conducted</td></tr>
+<tr><td>Admission Results</td><td>25th May 2026</td><td>Results published on portal & email</td></tr>
+<tr><td>Session Commencement</td><td>1st July 2027</td><td>New academic session begins</td></tr>
+</table>
+</div>
+
+
+<div class="right">
+<div class="right-box">
+<div class="right-header">
+<h3>Student Admission Banner</h3>
+<img src="WhatsApp Image 2026-10-12 at 5.36.38 PM.jpeg">
+<p style="color:#e8c765;font-size:13px;margin-top:8px;">Limited Seats Available for 2025-26!</p>
+</div>
+<div class="form" id="apply">
+<h3 style="text-align:center;border-bottom:2px solid #e8c765;padding-bottom:5px;">Online Application Form</h3>
+<label>Student Full Name</label>
+<input type="text" placeholder="Enter student name">
+<label>Grade Applying For</label>
+<select><option>-- Select Grade --</option><option>Play Group</option><option>Kindergarten</option><option>Grade 1 to 5</option><option>Grade 6 to 8</option><option>Matric</option><option>Intermediate</option></select>
+<label>Parent/Guardian Name</label>
+<input type="text" placeholder="Enter parent/guardian name">
+<label>Contact Number</label>
+<input type="text" placeholder="+92 300 1234567">
+<label>Email Address</label>
+<input type="email" placeholder="parent@email.com">
+<label>Upload Documents</label>
+<input type="file">
+<button class="btn-gold submit">Submit Application →</button>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<footer class="pro-footer">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;">
+<div><h3 style="color:#0a2a5e;">SEEKS EDUCATIONAL INSTITUTE</h3><p style="font-size:13px;color:#fcfdfe;margin-top:8px;">Islamabad, Pakistan<br>Quality Education Since 2018</p></div>
+<div><h3>Connect With Us</h3>
+<a href="http://www.youtube.com/@SeekseducationalinstituteISB" target="_blank" ><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+<a href="https://whatsapp.com/channel/0029VbAnZGr9MF943Mqff02p"target="blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@seeks.educational?is_from_webapp=1&sender_device=pc"><i class="fa fa-telegram" aria-hidden="true"></i></a>
+</div>
+
+<div><h3>Contact</h3><p style="font-size:13px;color:#f7f9fa;">+92 343 0075588<br>info@seeks.edu.pk</p></div>
+</div>
+</div><br>
+
+<br>
+<div class="footer-bottom"><center><span>@ 2026 Seeks Educational Institute Islamabad. All Rights Reserved.</span><span>Privacy | Terms</span></center></div>
+
+</footer>
+</body>
+</html>

@@ -1,0 +1,1026 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our-Library | Seek Educational Institute</title>
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial;
+}
+
+/* Navigation Bar */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    height: 65px;
+    width: auto;
+}
+
+.logo-area h1 {
+    font-size: 28px;
+    color: #0c1739;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Main Menu */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li > a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li > a:hover,
+.menu li > a.active {
+    color: #c9a227;
+    border-bottom: 2px solid #c9a227;
+    padding-bottom: 4px;
+}
+
+/* Admission-open Button */
+
+.menu li > a.admission-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #b8941f);
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 4px 10px rgba(212,175,55,0.4);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.menu li > a.admission-btn:hover {
+    background: linear-gradient(135deg, #b8941f, #d4af37);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+}
+
+/* Gallery Dropdown */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 220px;
+    list-style: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1001;
+}
+
+.dropdown li {
+    width: 100%;
+}
+
+.menu .dropdown li a {
+    display: block;
+    padding: 12px 18px;
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+}
+
+.menu .dropdown li a:hover {
+    background: #f5f0df;
+    color: #c9a227;
+    padding: 12px 18px;
+    border: none;
+}
+
+/* Dropdown Show on Hover */
+
+.menu li:hover > .dropdown {
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .logo-area h1 {
+        font-size: 21px;
+    }
+
+}
+/* HERO SECTION */
+
+.hero{
+    min-height:540px;
+    background:
+    linear-gradient(90deg,rgba(9,30,55,.90),rgba(9,30,55,.20)),
+    url('images (97).jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:70px 10%;
+    color:white;
+}
+
+.hero-content{
+    max-width:650px;
+}
+
+.hero small{
+    color:#ffbd59;
+    letter-spacing:4px;
+    font-weight:bold;
+}
+
+.hero h1{
+    font-size:58px;
+    margin:22px 0;
+    line-height:1.15;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.9;
+}
+
+
+
+/* INTRODUCTION */
+
+.intro{
+    padding:80px 9%;
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.intro img{
+    width:45%;
+    min-width:280px;
+    height:350px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.intro-text{
+    flex:1;
+    min-width:270px;
+}
+
+.heading-small{
+    color:#ed9130;
+    letter-spacing:3px;
+    font-weight:bold;
+}
+
+.intro-text h2{
+    color:#102d50;
+    font-size:36px;
+    margin:18px 0;
+}
+
+.intro-text p{
+    color:#626e7d;
+    line-height:1.9;
+    font-size:16px;
+}
+
+/* STATISTICS */
+
+.statistics{
+    background:#102d50;
+    color:white;
+    padding:40px 8%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    text-align:center;
+}
+
+.statistics h2{
+    color:#ffb347;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.statistics p{
+    font-size:15px;
+}
+
+/* SECTION HEADING */
+
+.section-heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-heading h2{
+    font-size:36px;
+    color:#102d50;
+    margin-bottom:12px;
+}
+
+.section-heading p{
+    color:#748092;
+    line-height:1.7;
+}
+
+/* ACTIVITIES */
+
+.activities{
+    padding:80px 8%;
+}
+
+.activity-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:28px;
+}
+
+.activity-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 20px #00000012;
+    transition:.3s;
+}
+
+.activity-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px #00000018;
+}
+
+.activity-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.activity-card h3{
+    color:#164b7d;
+    font-size:22px;
+    padding:18px 18px 8px;
+}
+
+.activity-card p{
+    padding:0 18px 22px;
+    color:#6b7582;
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* LEARNING METHODS */
+
+.learning{
+    background:#eaf1f8;
+    padding:80px 9%;
+}
+
+.learning-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.learning-box{
+    background:white;
+    padding:30px 25px;
+    border-radius:10px;
+    border-top:4px solid #ffad42;
+}
+
+.learning-box h3{
+    color:#164b7d;
+    font-size:21px;
+    margin-bottom:15px;
+}
+
+.learning-box p{
+    color:#687487;
+    line-height:1.8;
+}
+
+/* PROJECT SECTION */
+
+.project{
+    padding:80px 9%;
+    display:flex;
+    align-items:center;
+    gap:45px;
+    flex-wrap:wrap;
+}
+
+.project img{
+    width:45%;
+    min-width:280px;
+    height:340px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.project-text{
+    flex:1;
+    min-width:270px;
+}
+
+.project-text h2{
+    font-size:35px;
+    color:#102d50;
+    margin-bottom:20px;
+}
+
+.project-text p{
+    color:#687487;
+    line-height:1.9;
+    margin-bottom:15px;
+}
+
+/* ART SECTION */
+
+.art{
+    background:#fff3e3;
+    padding:75px 8%;
+}
+
+.art-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.art-grid img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.art-grid h3{
+    color:#164b7d;
+    margin:15px 0 8px;
+    font-size:21px;
+}
+
+.art-grid p{
+    color:#6b7582;
+    line-height:1.7;
+}
+
+/* SPECIAL MOMENTS */
+
+.moments{
+    padding:80px 8%;
+}
+
+.moments-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.moment{
+    background:white;
+    display:flex;
+    gap:20px;
+    padding:18px;
+    border-radius:10px;
+    box-shadow:0 4px 15px #0000000c;
+}
+
+.moment img{
+    width:140px;
+    height:120px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.moment h3{
+    color:#164b7d;
+    margin:8px 0;
+}
+
+.moment p{
+    font-size:14px;
+    color:#687487;
+    line-height:1.6;
+}
+
+
+/* MESSAGE */
+
+.message{
+    background:#102d50;
+    color:white;
+    text-align:center;
+    padding:75px 10%;
+}
+
+.message h2{
+    color:#ffb347;
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.message p{
+    font-size:18px;
+    line-height:1.9;
+    max-width:850px;
+    margin:auto;
+}
+ .pro-footer{background:#b8941f;color:white;padding:35px 5%;}
+
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+  <nav>
+<div class="logo-area">
+<img src="WhatsApp Image 2026-10-12 at 6.07.40 PM.jpeg"alt="Seeks Educational Institute Logo">
+<h1>Seeks Educational Institute</h1>
+</div>
+<ul class="menu">
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="about.html">About</a>
+<ul class="dropdown">
+<li><a href="Our-History.html">Our-History</a></li>
+<li><a href="Our-Mission">Our-Mission</a></li>
+<li><a href="Our-Staff">Our-Staff</a></li>
+<li><a href="Our-Investers">Our Invester</a></li>
+
+</li>
+</li>
+</ul>
+</li>
+<li><a href="admission.html">Admissions</a></li>
+<li><a href="program.html">Programs</a>
+<ul class="dropdown">
+<li><a href="Early-Years.html">Early-Years</a></li>
+<li><a href="Middle-classes.html">Middle</a></li>
+<li><a href="Primary-Classes.html">Primary</a></li>
+<li><a href="High-Classes.html">High</a></li>
+
+</li>
+</li>
+</ul>
+<!-- Gallery Dropdown Menu -->
+<li><a href="gallery.html">Gallery ▼</a>
+<ul class="dropdown">
+<li><a href="Sports-Day.html">Sports-Day</a></li>
+<li><a href="Annual-Function.html">Annual-Function</a></li>
+<li><a href="Teachers-Day.html">Teachers-Day</a></li>
+<li><a href="Class-Room-Activities.html">Class-Room-Activities</a></li>
+<li><a href="Our-Toppers.html">Our-Toppers</a></li>
+<li><a href="National-Days.html">National-Days</a></li>
+<li><a href="Our-Library.html">Our-Library</a></li>
+<li><a href="Learning-in-Classroom.html">Learning-in-Classroom</a></li>
+<li><a href="School-Building.html">School-Building</a></li>
+<li><a href="School-Trip.html">School-Trip</a></li>
+            </ul>
+
+        </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+        <!-- Admission Button -->
+
+        <li>
+            <a href="admission-open.html" class="admission-btn">
+                Admission-open
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Navigation End -->
+
+<br>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <small>LEARN • CREATE • PARTICIPATE</small>
+
+        <h1>Classroom Activities</h1>
+
+        <p>
+        Learning becomes more exciting when students
+        participate, explore and create together.
+        Discover the amazing classroom activities
+        at Seek Educational Institute.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="intro">
+
+    <img src="images (84).jpg"
+    alt="Classroom learning">
+
+    <div class="intro-text">
+
+        <span class="heading-small">OUR LEARNING ENVIRONMENT</span>
+
+        <h2>Learning Beyond Textbooks</h2>
+
+        <p>
+        At Seek Educational Institute, we believe that
+        education is not limited to books and classroom
+        lectures. Our classrooms are full of creativity,
+        teamwork, activities and exciting learning
+        experiences. We encourage every student to
+        participate in different educational activities
+        that develop confidence, communication skills
+        and problem-solving abilities.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="statistics">
+
+    <div>
+        <h2>25+</h2>
+        <p>Learning Activities</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Student Participation</p>
+    </div>
+
+    <div>
+        <h2>Weekly</h2>
+        <p>Creative Sessions</p>
+    </div>
+
+    <div>
+        <h2>All</h2>
+        <p>Class Levels</p>
+    </div>
+
+</section>
+
+
+<!-- CLASSROOM ACTIVITIES -->
+
+<section class="activities">
+
+    <div class="section-heading">
+
+        <h2>Our Classroom Activities</h2>
+
+        <p>
+        Different activities that make learning
+        interesting, enjoyable and meaningful.
+        </p>
+
+    </div>
+
+    <div class="activity-grid">
+
+        <div class="activity-card">
+
+            <img src="images (83).jpg">
+
+            <h3>Group Learning</h3>
+
+            <p>
+            Students work together in small groups,
+            share their ideas and solve different
+            educational tasks. Group learning develops
+            cooperation, friendship and teamwork.
+            </p>
+
+        </div>
+
+
+        <div class="activity-card">
+
+            <img src="images (85).jpg">
+
+            <h3>Class Presentations</h3>
+
+            <p>
+            Students present their ideas and knowledge
+            in front of classmates. These activities
+            improve confidence, speaking skills and
+            communication abilities.
+            </p>
+
+        </div>
+
+
+        <div class="activity-card">
+
+            <img src="images (82).jpg">
+
+            <h3>Art & Craft</h3>
+
+            <p>
+            Creative art activities allow students
+            to express their imagination through
+            drawing, painting, colouring and
+            handmade projects.
+            </p>
+
+        </div>
+
+
+        <div class="activity-card">
+
+            <img src="images (86).jpg">
+
+            <h3>Reading Activities</h3>
+
+            <p>
+            Reading sessions encourage students
+            to explore stories, improve vocabulary
+            and develop a lifelong habit of reading.
+            </p>
+
+        </div>
+
+
+        <div class="activity-card">
+
+            <img src="images (87).jpg">
+
+            <h3>Quiz Competitions</h3>
+
+            <p>
+            Educational quizzes help students
+            improve their general knowledge,
+            memory and quick thinking skills.
+            </p>
+
+        </div>
+
+
+        <div class="activity-card">
+
+            <img src="images (88).jpg">
+
+            <h3>Smart Learning</h3>
+
+            <p>
+            Technology-based lessons make difficult
+            concepts easier through educational
+            videos, presentations and digital tools.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LEARNING METHODS -->
+
+<section class="learning">
+
+    <div class="section-heading">
+
+        <h2>Our Learning Methods</h2>
+
+        <p>
+        We use creative teaching methods to make
+        every classroom experience valuable.
+        </p>
+
+    </div>
+
+    <div class="learning-grid">
+
+        <div class="learning-box">
+
+            <h3>01. Activity Based Learning</h3>
+
+            <p>
+            Students learn through practical tasks,
+            classroom games and interactive activities.
+            This approach makes lessons more enjoyable
+            and helps students understand concepts.
+            </p>
+
+        </div>
+
+        <div class="learning-box">
+
+            <h3>02. Collaborative Learning</h3>
+
+            <p>
+            Students share ideas, discuss topics
+            and complete assignments together.
+            They learn to respect different opinions
+            and work as a team.
+            </p>
+
+        </div>
+
+        <div class="learning-box">
+
+            <h3>03. Creative Learning</h3>
+
+            <p>
+            Drawing, writing, storytelling and
+            creative projects help students discover
+            their talents and develop new skills.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECT SECTION -->
+
+<section class="project">
+
+    <img src="images (89).jpg"
+    alt="Students classroom project">
+
+    <div class="project-text">
+
+        <h2>Student Projects & Teamwork</h2>
+
+        <p>
+        Project-based learning is an important part
+        of our educational environment. Students
+        participate in different projects related
+        to science, mathematics, English and
+        general knowledge.
+        </p>
+
+        <p>
+        Through these projects, students learn
+        how to plan their work, collect information,
+        share responsibilities and present their
+        final results. These activities develop
+        creativity, leadership and critical thinking.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ART AND CRAFT -->
+
+<section class="art">
+
+    <div class="section-heading">
+
+        <h2>Art, Craft & Creative Work</h2>
+
+        <p>
+        Every child has a creative side.
+        We provide opportunities to explore it.
+        </p>
+
+    </div>
+
+    <div class="art-grid">
+
+        <div>
+
+            <img src="images (90).jpg">
+
+            <h3>Drawing & Painting</h3>
+
+            <p>
+            Students express their ideas through
+            colours, drawings and beautiful artwork.
+            </p>
+
+        </div>
+
+        <div>
+
+            <img src="images (91).jpg">
+
+            <h3>Creative Craft</h3>
+
+            <p>
+            Handmade projects help students
+            develop imagination and creative skills.
+            </p>
+
+        </div>
+
+        <div>
+
+            <img src="images (92).jpg">
+
+            <h3>Classroom Displays</h3>
+
+            <p>
+            Students decorate their classroom
+            with educational charts and artwork.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SPECIAL MOMENTS -->
+
+<section class="moments">
+
+    <div class="section-heading">
+
+        <h2>Special Classroom Moments</h2>
+
+        <p>
+        Little moments, wonderful memories
+        and unforgettable learning experiences.
+        </p>
+
+    </div>
+
+    <div class="moments-grid">
+
+        <div class="moment">
+
+            <img src="images (93).jpg">
+
+            <div>
+                <h3>Morning Learning</h3>
+
+                <p>
+                Students begin their day with
+                positive energy, classroom discussions
+                and interesting lessons.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="moment">
+
+            <img src="images (94).jpg">
+
+            <div>
+                <h3>Interactive Lessons</h3>
+
+                <p>
+                Teachers encourage students to
+                ask questions, participate and
+                share their thoughts.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="moment">
+
+            <img src="images (95).jpg">
+
+            <div>
+                <h3>Creative Activities</h3>
+
+                <p>
+                Students enjoy different creative
+                tasks and proudly display their
+                classroom artwork.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="moment">
+
+            <img src="images (96).jpg">
+
+            <div>
+                <h3>Learning Together</h3>
+
+                <p>
+                Students build friendships and
+                improve their knowledge through
+                shared learning experiences.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- FINAL MESSAGE -->
+
+<section class="message">
+
+    <h2>Learning Today, Leading Tomorrow</h2>
+
+    <p>
+    At Seek Educational Institute, every activity
+    is an opportunity to learn something new.
+    We believe in developing confident, creative
+    and responsible students who are ready to
+    achieve great things in the future.
+    </p>
+
+</section><br>
+<footer class="pro-footer">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;">
+<div><h3 style="color:#0a2a5e;">SEEKS EDUCATIONAL INSTITUTE</h3><p style="font-size:13px;color:#fcfdfe;margin-top:8px;">Islamabad, Pakistan<br>Quality Education Since 2018</p></div>
+<div><h3>Connect With Us</h3>
+<a href="http://www.youtube.com/@SeekseducationalinstituteISB" target="_blank" ><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+<a href="https://whatsapp.com/channel/0029VbAnZGr9MF943Mqff02p"target="blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@seeks.educational?is_from_webapp=1&sender_device=pc"><i class="fa fa-telegram" aria-hidden="true"></i></a>
+</div>
+
+<div><h3>Contact</h3><p style="font-size:13px;color:#f7f9fa;">+92 343 0075588<br>info:@seek.institiue.gmail.com
+</div>
+</div><br>
+
+<br>
+<div class="footer-bottom"><center><span>@ 2026 Seeks Educational Institute Islamabad. All Rights Reserved.</span><span>Privacy | Terms</span></center></div>
+</footer>
+</body>
+</html>
